@@ -1,0 +1,18 @@
+# Database (don't upload - resets on cloud anyway)
+attendance_system.db
+
+# Temp files
+temp_*.xlsx
+temp_*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ZIP files
+*.zip
+
+# Windows
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,329 @@
+LJ University
+Attendance Early Warning Report
+Department: MCA | Division: B
+Generated: 04 May 2026, 02:06 PM
+============================================================
+
+SUMMARY
+Total Students    : 47
+Division Average  : 72.6%
+Students At Risk  : 22
+
+AT-RISK STUDENTS
+------------------------------------------------------------
+
+Name     : JOGADIYA HARSH DIPAKBHAI
+Adm No   : 25004401110142
+Overall  : 47.0%
+Risk     : High Risk (Score: 100/100)
+Reasons  :
+  - Overall attendance is 47.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Critically low attendance — below 50%
+  - Critically low in 'Python Programming': 44.0%
+  - Critically low in 'Communication and Technical Report Writing': 48.0%
+  - Critically low in 'Object Oriented Programming with JAVA': 44.0%
+  - Critically low in 'Data Structure': 45.0%
+  - Below threshold in 'Data Structure - Lab': 55.0%
+  - Critically low in 'Software Engineering and Testing': 45.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 50.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : MEVCHA RAJ YASHVANTBHAI
+Adm No   : 25004401110233
+Overall  : 47.0%
+Risk     : High Risk (Score: 100/100)
+Reasons  :
+  - Overall attendance is 47.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Critically low attendance — below 50%
+  - Critically low in 'Python Programming': 43.0%
+  - Critically low in 'Communication and Technical Report Writing': 44.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 52.0%
+  - Critically low in 'Data Structure': 41.0%
+  - Critically low in 'Data Structure - Lab': 48.0%
+  - Critically low in 'Software Engineering and Testing': 45.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 52.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : FARHANAKHTAR RASULMIYA MALEK
+Adm No   : 25004401110239
+Overall  : 45.0%
+Risk     : High Risk (Score: 100/100)
+Reasons  :
+  - Overall attendance is 45.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Critically low attendance — below 50%
+  - Critically low in 'Python Programming': 49.0%
+  - Below threshold in 'Communication and Technical Report Writing': 52.0%
+  - Critically low in 'Object Oriented Programming with JAVA': 49.0%
+  - Critically low in 'Data Structure': 37.0%
+  - Critically low in 'Data Structure - Lab': 48.0%
+  - Critically low in 'Software Engineering and Testing': 25.0%
+  - Critically low in 'Advanced Web Development using Laravel': 45.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : VYAS RUTULKUMAR SHAILESHBHAI
+Adm No   : 25004401110267
+Overall  : 29.0%
+Risk     : High Risk (Score: 100/100)
+Reasons  :
+  - Overall attendance is 29.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Critically low attendance — below 50%
+  - Critically low in 'Python Programming': 34.0%
+  - Critically low in 'Communication and Technical Report Writing': 36.0%
+  - Critically low in 'Object Oriented Programming with JAVA': 29.0%
+  - Critically low in 'Data Structure': 29.0%
+  - Critically low in 'Data Structure - Lab': 14.0%
+  - Critically low in 'Software Engineering and Testing': 25.0%
+  - Critically low in 'Advanced Web Development using Laravel': 37.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : PORIYA PAVAN GOVINDBHAI
+Adm No   : 25004401110275
+Overall  : 34.0%
+Risk     : High Risk (Score: 100/100)
+Reasons  :
+  - Overall attendance is 34.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Critically low attendance — below 50%
+  - Critically low in 'Python Programming': 35.0%
+  - Critically low in 'Communication and Technical Report Writing': 24.0%
+  - Critically low in 'Object Oriented Programming with JAVA': 27.0%
+  - Below threshold in 'Data Structure': 54.0%
+  - Critically low in 'Data Structure - Lab': 27.0%
+  - Critically low in 'Software Engineering and Testing': 35.0%
+  - Critically low in 'Advanced Web Development using Laravel': 47.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : SUTHAR MAHAMMADHUSAIN NAJARMAHAMMAD
+Adm No   : 25004401110064
+Overall  : 53.0%
+Risk     : High Risk (Score: 95/100)
+Reasons  :
+  - Overall attendance is 53.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Critically low in 'Python Programming': 47.0%
+  - Below threshold in 'Communication and Technical Report Writing': 68.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 53.0%
+  - Critically low in 'Data Structure': 45.0%
+  - Below threshold in 'Data Structure - Lab': 55.0%
+  - Critically low in 'Software Engineering and Testing': 48.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 62.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : SUTHAR AKSH KAMLESHBHAI
+Adm No   : 25004401110125
+Overall  : 55.0%
+Risk     : High Risk (Score: 90/100)
+Reasons  :
+  - Overall attendance is 55.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Below threshold in 'Python Programming': 58.0%
+  - Below threshold in 'Communication and Technical Report Writing': 52.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 60.0%
+  - Critically low in 'Data Structure': 41.0%
+  - Below threshold in 'Data Structure - Lab': 61.0%
+  - Below threshold in 'Software Engineering and Testing': 58.0%
+  - Critically low in 'Advanced Web Development using Laravel': 42.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : NANDANIYA YOGESHKUMAR LAKHAMANBHAI
+Adm No   : 25004401110134
+Overall  : 54.0%
+Risk     : High Risk (Score: 90/100)
+Reasons  :
+  - Overall attendance is 54.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Below threshold in 'Python Programming': 53.0%
+  - Below threshold in 'Communication and Technical Report Writing': 56.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 56.0%
+  - Critically low in 'Data Structure': 45.0%
+  - Critically low in 'Data Structure - Lab': 46.0%
+  - Below threshold in 'Software Engineering and Testing': 51.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 70.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : MISTRY JASKUMAR DIPAKBHAI
+Adm No   : 25004401110253
+Overall  : 59.0%
+Risk     : High Risk (Score: 90/100)
+Reasons  :
+  - Overall attendance is 59.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Below threshold in 'Python Programming': 68.0%
+  - Below threshold in 'Communication and Technical Report Writing': 64.0%
+  - Critically low in 'Object Oriented Programming with JAVA': 43.0%
+  - Below threshold in 'Data Structure': 62.0%
+  - Below threshold in 'Data Structure - Lab': 65.0%
+  - Critically low in 'Software Engineering and Testing': 48.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 67.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : RABADI MAHAMMADALI KASAMBHAI
+Adm No   : 25004401110061
+Overall  : 52.0%
+Risk     : High Risk (Score: 85/100)
+Reasons  :
+  - Overall attendance is 52.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Critically low in 'Python Programming': 43.0%
+  - Below threshold in 'Communication and Technical Report Writing': 68.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 52.0%
+  - Below threshold in 'Data Structure': 50.0%
+  - Below threshold in 'Data Structure - Lab': 55.0%
+  - Below threshold in 'Software Engineering and Testing': 54.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 57.0%
+  - Weak in 7 subjects simultaneously — indicates a pattern
+
+Name     : RAI ANCHAL DHANANJAY
+Adm No   : 25004401110265
+Overall  : 57.0%
+Risk     : High Risk (Score: 75/100)
+Reasons  :
+  - Overall attendance is 57.0% — below the required 75%
+  - Severely low attendance — below 60%
+  - Below threshold in 'Python Programming': 53.0%
+  - Below threshold in 'Communication and Technical Report Writing': 64.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 55.0%
+  - Below threshold in 'Data Structure - Lab': 55.0%
+  - Below threshold in 'Software Engineering and Testing': 67.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 50.0%
+  - Weak in 6 subjects simultaneously — indicates a pattern
+
+Name     : VISHALBHAI BHAILALBHAI DULERA
+Adm No   : 25004401110121
+Overall  : 71.0%
+Risk     : High Risk (Score: 55/100)
+Reasons  :
+  - Overall attendance is 71.0% — below the required 75%
+  - Below threshold in 'Python Programming': 70.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 70.0%
+  - Below threshold in 'Data Structure - Lab': 65.0%
+  - Below threshold in 'Software Engineering and Testing': 64.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 72.0%
+  - Weak in 5 subjects simultaneously — indicates a pattern
+
+Name     : JARU DEEP KATHADBHAI
+Adm No   : 25004401110132
+Overall  : 69.0%
+Risk     : High Risk (Score: 55/100)
+Reasons  :
+  - Overall attendance is 69.0% — below the required 75%
+  - Below threshold in 'Python Programming': 64.0%
+  - Below threshold in 'Communication and Technical Report Writing': 68.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 64.0%
+  - Below threshold in 'Data Structure': 70.0%
+  - Below threshold in 'Software Engineering and Testing': 67.0%
+  - Weak in 5 subjects simultaneously — indicates a pattern
+
+Name     : KUMAVAT NAKUL PRAVINBHAI
+Adm No   : 25004401110252
+Overall  : 70.0%
+Risk     : High Risk (Score: 55/100)
+Reasons  :
+  - Overall attendance is 70.0% — below the required 75%
+  - Below threshold in 'Python Programming': 64.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 73.0%
+  - Below threshold in 'Data Structure - Lab': 65.0%
+  - Below threshold in 'Software Engineering and Testing': 54.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 72.0%
+  - Weak in 5 subjects simultaneously — indicates a pattern
+
+Name     : SOLANKI JIGAR DINESHBHAI
+Adm No   : 25004401110266
+Overall  : 70.0%
+Risk     : High Risk (Score: 55/100)
+Reasons  :
+  - Overall attendance is 70.0% — below the required 75%
+  - Below threshold in 'Python Programming': 64.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 67.0%
+  - Below threshold in 'Data Structure - Lab': 72.0%
+  - Below threshold in 'Software Engineering and Testing': 70.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 72.0%
+  - Weak in 5 subjects simultaneously — indicates a pattern
+
+Name     : TRAMBADIYA DARSHIT NARESHBHAI
+Adm No   : 25004401110276
+Overall  : 71.0%
+Risk     : High Risk (Score: 55/100)
+Reasons  :
+  - Overall attendance is 71.0% — below the required 75%
+  - Below threshold in 'Python Programming': 71.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 73.0%
+  - Below threshold in 'Data Structure - Lab': 72.0%
+  - Below threshold in 'Software Engineering and Testing': 70.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 60.0%
+  - Weak in 5 subjects simultaneously — indicates a pattern
+
+Name     : VAMJA KUNJ ASHVINBHAI
+Adm No   : 25004401110277
+Overall  : 66.0%
+Risk     : High Risk (Score: 55/100)
+Reasons  :
+  - Overall attendance is 66.0% — below the required 75%
+  - Below threshold in 'Python Programming': 73.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 61.0%
+  - Below threshold in 'Data Structure': 66.0%
+  - Below threshold in 'Data Structure - Lab': 55.0%
+  - Below threshold in 'Software Engineering and Testing': 61.0%
+  - Weak in 5 subjects simultaneously — indicates a pattern
+
+Name     : SUTHAR BHAVIKKUMAR JERAMBHAI
+Adm No   : 25003401110015
+Overall  : 67.0%
+Risk     : High Risk (Score: 55/100)
+Reasons  :
+  - Overall attendance is 67.0% — below the required 75%
+  - Below threshold in 'Python Programming': 67.0%
+  - Below threshold in 'Communication and Technical Report Writing': 72.0%
+  - Below threshold in 'Data Structure - Lab': 55.0%
+  - Below threshold in 'Software Engineering and Testing': 61.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 52.0%
+  - Weak in 5 subjects simultaneously — indicates a pattern
+
+Name     : JOSHI MORARDAS RAJESHBHAI
+Adm No   : 25004401110230
+Overall  : 70.0%
+Risk     : High Risk (Score: 50/100)
+Reasons  :
+  - Overall attendance is 70.0% — below the required 75%
+  - Below threshold in 'Python Programming': 64.0%
+  - Below threshold in 'Communication and Technical Report Writing': 68.0%
+  - Below threshold in 'Data Structure': 58.0%
+  - Below threshold in 'Software Engineering and Testing': 61.0%
+  - Weak in 4 subjects simultaneously — indicates a pattern
+
+Name     : RAMANANDI DIPAKKUMAR KANAIYALAL
+Adm No   : 25004401110138
+Overall  : 72.0%
+Risk     : Warning (Score: 45/100)
+Reasons  :
+  - Overall attendance is 72.0% — below the required 75%
+  - Below threshold in 'Object Oriented Programming with JAVA': 64.0%
+  - Below threshold in 'Data Structure - Lab': 70.0%
+  - Below threshold in 'Advanced Web Development using Laravel': 67.0%
+  - Weak in 3 subjects simultaneously — indicates a pattern
+
+Name     : TOMAR JYOTIKUMARI MUKESH SINGH
+Adm No   : 25004401110165
+Overall  : 73.0%
+Risk     : Warning (Score: 45/100)
+Reasons  :
+  - Overall attendance is 73.0% — below the required 75%
+  - Below threshold in 'Python Programming': 73.0%
+  - Below threshold in 'Object Oriented Programming with JAVA': 58.0%
+  - Below threshold in 'Software Engineering and Testing': 67.0%
+  - Weak in 3 subjects simultaneously — indicates a pattern
+
+Name     : DHIVAR OM NARESHKUMAR
+Adm No   : 25004401110256
+Overall  : 74.0%
+Risk     : Warning (Score: 45/100)
+Reasons  :
+  - Overall attendance is 74.0% — below the required 75%
+  - Below threshold in 'Object Oriented Programming with JAVA': 70.0%
+  - Below threshold in 'Data Structure - Lab': 68.0%
+  - Below threshold in 'Software Engineering and Testing': 70.0%
+  - Weak in 3 subjects simultaneously — indicates a pattern
